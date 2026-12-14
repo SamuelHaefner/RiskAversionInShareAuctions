@@ -83,7 +83,7 @@ Below, I describe the basic procedure to do so. (Further down, in the Example se
 4. After the scripts completed, download the *.dat files with the estimates.
 5. Run the scripts described under Point 4 in Section [Overview](#Overview) above.
 
-*Comment 3:* The estimates that I obtained and reported in the manuscript (```Estimate Data.zip```) can be downloaded [here](https://drive.google.com/file/d/1PlKXkPn4GbM3ImMSvveuznnPRTeeURGe/view?usp=sharing). This file contains the .dat files, so that the interested reader may directly jump to Point 5 above.
+*Comment 3:* The estimates that I obtained and reported in the manuscript (```Estimate Data.zip```) can be downloaded [here](https://drive.proton.me/urls/5KSR462BRG#w69D2UQyUNKN). This file contains the .dat files, so that the interested reader may directly jump to Point 5 above.
 
 # Example
 
